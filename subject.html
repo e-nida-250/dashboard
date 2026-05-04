@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTrack student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="navbar">
+        <div class="logo">EduTrack</div>
+        <nav>
+            <a href="index.html" >Home</a>
+            <a href="subject.html" class="active">Subject</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="notes.html">Notes</a>
+        </nav>
+     </header>
+
+     <main>
+        <section class="page-header">
+            <div class="container"> 
+                <h2>My subject</h2>
+                <button class="btn btn-primary" id="add-btn">+ add subject</button>
+            </div>
+        </section>
+        <section>
+            <!-- search bar -->
+             <input type="text" id="search-input" class="search-input" placeholder="search subject..."/>
+             <!-- subject card -->
+
+             <div class="subject-grid" id="subject-container">
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h2>Javascript Fundamentals</h2>
+                        <span class="badge">SWDJF301</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="grade-badge grade-c">85% - C</div>
+                        <p class="credits">Credits:3</p>
+                    </div>
+                </article>
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h2>Vue.js Framework</h2>
+                        <span class="badge">SWDVF301</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="grade-badge grade-d">78% - D</div>
+                        <p class="credits">Credits:3</p>
+                    </div>
+                </article>
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h2>Version Control</h2>
+                        <span class="badge">SWDVC301</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="grade-badge grade-a">92% - A</div>
+                        <p class="credit">Credits:3</p>
+                    </div>
+                </article>
+                </article>
+                <article class="subject-card">
+                    <div class="card-header">
+                        <h2>Website Development</h2>
+                        <span class="badge">SWDWD301</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="grade-badge grade-b">88% - B</div>
+                        <p class="credit">Credits:3</p>
+                    </div>
+                </article>
+             
+        </section>
+     </main>
+     <footer class="footer">
+        <p>&copy; 2026 EduTrack . Level 3 IgaNow tech program internaship</p>
+     </footer>
+</body>
+</html>
